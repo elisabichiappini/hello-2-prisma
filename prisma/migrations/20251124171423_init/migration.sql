@@ -1,0 +1,18 @@
+/*
+  Warnings:
+
+  - Made the column `content` on table `Post` required. This step will fail if there are existing NULL values in that column.
+  - Made the column `name` on table `User` required. This step will fail if there are existing NULL values in that column.
+
+*/
+-- DropForeignKey
+ALTER TABLE `Post` DROP FOREIGN KEY `Post_authorId_fkey`;
+
+-- DropIndex
+DROP INDEX `Post_authorId_fkey` ON `Post`;
+
+-- AlterTable
+ALTER TABLE `Post` MODIFY `content` TEXT NOT NULL;
+
+-- AlterTable
+ALTER TABLE `User` MODIFY `name` VARCHAR(191) NOT NULL;
