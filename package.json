@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "migrate": "prisma migrate dev"
+    "migrate": "prisma migrate dev",
+    "dev": "node app.js"
   },
   "keywords": [],
   "author": "",
